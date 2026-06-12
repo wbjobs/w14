@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx http-server:*)",
+      "Bash(timeout 3 curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080)",
+      "WebFetch(domain:localhost)",
+      "Bash(curl -s http://localhost:8080)",
+      "Bash(curl -s -o /dev/null -w \"index.js: %{http_code}\\\\n\" http://localhost:8080/index.js)",
+      "Bash(curl -s -o /dev/null -w \"games.js: %{http_code}\\\\n\" http://localhost:8080/games.js)",
+      "Bash(curl -s -o /dev/null -w \"style.css: %{http_code}\\\\n\" http://localhost:8080/style.css)",
+      "Bash(curl -s -o /dev/null -w \"tentacles.png: %{http_code}\\\\n\" http://localhost:8080/assets/tentacles.png)",
+      "Bash(curl -s -o /dev/null -w \"cube_monster.png: %{http_code}\\\\n\" http://localhost:8080/assets/cube_monster.png)"
+    ]
+  }
+}
